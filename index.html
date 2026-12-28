@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invictus Barbearia, Passo Fundo</title>
+<meta name="description" content="Cabelo, barba e sobrancelha com hora marcada na Invictus Barbearia, em Passo Fundo.">
+<meta property="og:title" content="Invictus Barbearia">
+<meta property="og:description" content="Agende cabelo, barba e sobrancelha pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paineisoficiais.github.io/invictus-barbearia/">
+<meta property="og:image" content="https://paineisoficiais.github.io/invictus-barbearia/midia/capa.jpg">
+<meta name="theme-color" content="#f3f2ef">
+<style>
+@font-face{font-family:Cinzel;font-weight:400;font-display:swap;src:url(midia/cinzel.woff2)}
+@font-face{font-family:Jost;font-weight:100 900;font-display:swap;src:url(midia/jost.woff2)}
+:root{--tinta:#22242a;--cinza:#565961;--ouro:#94691f;--fio:#b98a35;--prata:#9a9da4;--claro:#f7f6f3;--lado:clamp(1.5rem,6vw,7rem)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.5 Jost,sans-serif;color:var(--tinta);background:#efeeeb;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}ul{list-style:none;padding:0}img{display:block}
+h1,h2,h3{font-family:Cinzel,serif;font-weight:400;line-height:1.05}
+h2{font-size:clamp(2.1rem,4.5vw,4rem)}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.ouro{background:linear-gradient(100deg,#7d5a1c,#c79a45 28%,#e2bf72 44%,#b98a35 60%,#80591a 82%,#b98a35);-webkit-background-clip:text;background-clip:text;color:transparent}
+.b{display:flex;align-items:center;justify-content:center;min-height:58px;padding:.5rem 2.1rem;font-weight:500;font-size:1.125rem;text-align:center;text-decoration:none;background:#1b1d22;color:#f0d692;border:1px solid var(--fio);transition:background .2s}
+.b:hover{background:#33363e}.b.g{background:#f7f6f3b8;color:var(--tinta);border-color:var(--prata)}.b.g:hover{background:#fff}
+.l{width:7.5rem;height:1px;background:var(--fio)}
+.topo{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:center;background:#f7f6f3f2;border-bottom:1px solid #c9cace}
+.topo button{flex:0 1 11rem;min-height:56px;padding:0 .25rem;border:0;border-bottom:2px solid transparent;background:none}
+.topo [aria-selected=true]{border-color:var(--fio);font-weight:500}
+.aba{min-height:100vh;min-height:100svh;padding-top:57px;background:url(midia/marmore-v2.webp) center/cover}
+.aba[hidden]{display:none}
+.inicio{position:relative;display:flex;background-image:url(midia/marmore-v.webp)}
+.inicio>img{display:none}
+.inicio .c{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;padding:2rem 1.5rem 6.5rem;text-align:center}
+.inicio h1{font-size:min(15.4vw,5rem);letter-spacing:.02em}.inicio .sub{margin-top:.6rem;font:400 1.2rem Cinzel;color:var(--cinza)}
+.inicio .l{margin:1.6rem 0}.inicio .k{display:grid;gap:.75rem;width:100%;max-width:26rem;margin-top:3.5rem}
+.situacao{margin-top:.35rem;color:var(--cinza)}.situacao.aberto{color:#17693a;font-weight:500}
+.barbeiro{display:flex;flex-direction:column;min-height:calc(100svh - 57px)}
+.barbeiro .foto{flex:1;display:flex;align-items:flex-end;justify-content:center;min-height:21rem;overflow:hidden;padding-top:1.5rem}
+.barbeiro .foto img{width:min(112vw,30rem);max-width:none;margin-bottom:-13vw;filter:drop-shadow(0 10px 22px #0003)}
+.ficha{position:relative;padding:1.6rem 1.5rem 6.5rem;background:var(--claro);border-top:2px solid var(--fio)}
+.ig{display:inline-block;padding:.4rem 0;color:var(--cinza);text-underline-offset:4px}
+.ficha fieldset{border:0;padding:0;min-width:0}.ficha legend{padding:0;margin:.8rem 0 .5rem}
+.op{display:grid;grid-template-columns:repeat(3,auto);gap:.5rem}
+.op button{min-height:50px;padding:0 .4rem;border:1px solid #a9acb3;background:#fff}
+.op [aria-pressed=true]{background:var(--ouro);border-color:var(--ouro);color:#fff;font-weight:500}
+.ficha fieldset+fieldset{margin-top:1.1rem}.op.turno{grid-template-columns:1fr 1fr}.op.dia{grid-template-columns:repeat(3,1fr)}.op button:disabled{color:#767980;background:#ececea;border-style:dashed;cursor:not-allowed}.dica:empty{display:none}.dica{margin-top:.6rem;color:var(--cinza)}
+.erro{min-height:1.6rem;margin:.35rem 0;color:#a3231c}.ficha .b{width:100%}
+.casa{padding-inline:var(--lado)}.casa .dentro,.loja .dentro{max-width:78rem;margin:auto;padding:3rem 0 7rem}
+.casa .msg{max-width:34rem;margin:1.4rem 0 2rem;font-size:1.25rem}
+.casa .grade{display:grid;gap:1.25rem}.painel{padding:1.75rem 1.5rem;background:#f7f6f3f0;border:1px solid #c4c6cb}
+.painel h3{font-size:1.5rem;margin-bottom:.75rem}.painel address{font-style:normal;margin-bottom:1.25rem}.painel .b+.b{margin-top:.6rem}
+table{width:100%;border-collapse:collapse;margin-top:.9rem}th,td{padding:.45rem 0;font-weight:400;text-align:left;border-top:1px solid #d5d6da}td{text-align:right}.hoje>*{font-weight:600}
+.nota{margin-top:.8rem;color:var(--cinza)}
+.mapa iframe{display:block;width:100%;height:20rem;border:1px solid #c4c6cb;background:#e4e4e4}
+.loja{padding-inline:var(--lado);background-image:url(midia/marmore-v.webp)}
+.loja .dentro>p{margin:1rem 0 2.25rem;max-width:32rem;font-size:1.15rem}
+.loja ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
+.loja li{display:flex;flex-direction:column;padding:1.5rem;background:#f7f6f3f0;border:1px solid #c4c6cb;text-align:center}
+.loja li img{height:13rem;width:100%;object-fit:contain;margin-bottom:1.25rem;filter:drop-shadow(0 8px 12px #0003)}
+.loja h3{font-size:1.35rem}.loja li p{margin:.3rem 0 1.2rem;color:var(--cinza)}.loja .b{margin-top:auto;min-height:52px;padding-inline:1rem}
+@media(min-width:900px){
+.topo{justify-content:flex-end;padding-right:var(--lado)}.topo button{flex:none;padding:0 1.6rem}
+.aba{background-image:url(midia/marmore-h.webp)}
+.inicio>img{display:block;position:absolute;left:-14px;bottom:0;height:min(88%,54vw);filter:drop-shadow(0 18px 40px #0003)}
+.inicio .c{align-items:flex-start;text-align:left;margin-left:51%;width:49%;padding:2rem 3rem 4rem 0}
+.inicio h1{font-size:min(8vw,9rem)}.inicio .sub{font-size:1.9rem}.inicio .k{grid-auto-flow:column;max-width:none;width:auto;margin-top:2.25rem}
+.barbeiro{flex-direction:row;align-items:stretch}.barbeiro .foto{flex:1.15;padding:3rem 0 0;justify-content:flex-start}.barbeiro .foto img{width:auto;height:min(80vh,54vw);margin:0 0 0 -14px}
+.ficha{flex:1;display:flex;flex-direction:column;justify-content:center;border-top:0;border-left:2px solid var(--fio);padding:3rem clamp(2rem,5vw,5.5rem) 5rem}
+.ficha .op{gap:.75rem}.ficha .op button{min-height:52px}.ficha legend{font-size:1.15rem}
+.casa .grade{grid-template-columns:1fr 1fr}.mapa{grid-column:1/-1}.casa .dentro,.loja .dentro{padding-top:5rem}
+.loja ul{grid-template-columns:repeat(5,1fr)}.loja li{padding:1.5rem 1rem}}
+/* TV */
+.tv,.tv body{height:100%;overflow:hidden}.tela{position:fixed;inset:0;display:flex;align-items:center;gap:5vw;padding:5vw;background:url(midia/marmore-h.webp) center/cover;opacity:0;transition:opacity 1.2s;font-size:2.2vw}
+.tela.on{opacity:1}.tela h1{font-size:10vw}.tela h2{font-size:5.5vw}.tela .foto{position:absolute;left:-1vw;bottom:0;height:90vh}.tela .d{margin-left:49vw}.tela .l{width:14vw;margin:2.5vw 0}
+.tela svg{width:15vw;height:15vw;background:#fff;display:block}.tela .qr{display:flex;align-items:center;gap:2vw;margin-top:2.5vw}.tela .pr{display:grid;grid-template-columns:repeat(5,1fr);gap:3vw;margin-top:4vw;text-align:center;font-size:1.9vw;white-space:nowrap}.tela .pr img{height:19vw;width:100%;object-fit:contain;margin-bottom:1.5vw;filter:drop-shadow(0 1vw 1vw #0003)}.tela table{width:44vw}
+@media(prefers-reduced-motion:reduce){.tela,.b{transition:none}}
+</style>
+</head>
+<body><noscript>Agende pelo WhatsApp: (54) 99115-0851</noscript>
+<script>
+/* EDITE AQUI. Para incluir outro barbeiro, copie o bloco { ... } dentro de BARBEIROS. */
+const BARBEIROS=[{nome:'Cristofer',instagram:'cristofer.barbeiro',whatsapp:'5554991150851',foto:'cristofer'}];
+const SERVICOS=['Cabelo','Barba','Sobrancelha'];/* dias e turnos do agendamento saem de SEMANA, abaixo */
+const WHATSAPP_PRODUTOS='5554991150851';
+const LOJA={instagram:'invictus_barbeariia',endereco:'R. Irineo Peres da Silva, 60, São José, Passo Fundo - RS, 99052-255',
+mensagem:'Seu tempo merece cuidado. Escolha o barbeiro, diga o que deseja fazer e combine o horário direto com ele.'};
+const SEMANA=[null,null,[14,19],[14,19],[14,19],[14,19],[9,19]];/* domingo a sábado: abertura e último horário */
+const DATAS={'2026-12-24':[9,19],'2026-12-25':null,'2026-12-31':[9,19],'2027-01-01':null};
+const AVISO={ate:'2027-01-01',texto:'Em 31 de dezembro, das 9h às 19h. Fechado em 1º de janeiro.'};
+const PRODUTOS=[['caramelo','Cera Caramelo','80 g'],['uva','Cera Uva','80 g'],['coffee','Pasta Coffee','80 g'],['shampoo','Shampoo 4 em 1','240 ml'],['leavein','Leave-in','240 ml']];
+const MIDIA={cristofer:'midia/cristofer.webp',caramelo:'midia/caramelo.webp',uva:'midia/uva.webp',coffee:'midia/coffee.webp',shampoo:'midia/shampoo.webp',leavein:'midia/leavein.webp'};
+const QR='<svg viewBox="0 0 47 47" class="segno"><path class="qrline" stroke="#000" d="M3 3.5h7m2 0h1m4 0h8m1 0h1m4 0h1m2 0h2m1 0h7m-41 1h1m5 0h1m2 0h2m1 0h1m2 0h1m1 0h1m2 0h2m2 0h2m1 0h2m3 0h1m1 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m1 0h5m3 0h1m2 0h2m4 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h2m3 0h1m1 0h1m4 0h1m2 0h4m2 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m2 0h1m6 0h3m1 0h4m5 0h1m2 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m1 0h3m2 0h1m4 0h1m1 0h2m3 0h5m4 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-33 1h4m1 0h2m1 0h1m1 0h1m2 0h2m3 0h2m4 0h1m-33 1h1m1 0h5m3 0h1m1 0h1m1 0h1m1 0h5m4 0h1m1 0h1m1 0h1m1 0h2m1 0h5m-37 1h2m4 0h1m2 0h1m4 0h1m2 0h1m1 0h4m1 0h1m3 0h3m1 0h1m1 0h1m1 0h3m-41 1h1m1 0h1m1 0h1m1 0h2m2 0h2m2 0h1m1 0h3m1 0h1m3 0h1m2 0h2m3 0h2m1 0h2m-34 1h2m4 0h1m4 0h1m5 0h2m4 0h3m2 0h7m1 0h1m-39 1h1m3 0h3m1 0h2m2 0h1m1 0h1m1 0h1m6 0h2m1 0h2m2 0h1m1 0h1m1 0h1m1 0h2m-39 1h2m6 0h1m1 0h2m2 0h2m3 0h1m1 0h2m5 0h1m1 0h2m2 0h7m-40 1h3m1 0h6m1 0h1m1 0h4m2 0h3m4 0h4m1 0h2m2 0h3m-39 1h2m1 0h1m4 0h1m6 0h1m3 0h4m3 0h1m1 0h1m3 0h1m1 0h1m2 0h1m1 0h2m-38 1h4m1 0h2m3 0h2m1 0h2m1 0h1m4 0h2m3 0h1m1 0h1m1 0h1m1 0h1m1 0h2m-39 1h1m2 0h2m4 0h2m3 0h2m2 0h4m1 0h1m4 0h1m2 0h2m1 0h4m2 0h1m-41 1h1m2 0h1m2 0h1m2 0h2m1 0h1m5 0h1m2 0h1m2 0h1m1 0h2m1 0h2m1 0h1m3 0h2m1 0h1m-39 1h1m3 0h1m2 0h6m4 0h1m2 0h2m1 0h1m1 0h1m3 0h4m2 0h2m-38 1h4m1 0h5m4 0h1m3 0h1m3 0h1m1 0h1m1 0h2m1 0h2m2 0h1m1 0h1m1 0h3m-40 1h2m2 0h1m4 0h1m1 0h3m1 0h6m1 0h3m2 0h2m2 0h2m1 0h1m1 0h1m2 0h2m-41 1h3m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1m2 0h1m4 0h3m1 0h1m1 0h2m1 0h3m-35 1h3m3 0h2m1 0h1m3 0h1m1 0h2m1 0h4m1 0h3m2 0h7m1 0h1m-40 1h3m2 0h5m1 0h1m1 0h1m1 0h4m1 0h1m4 0h1m1 0h1m1 0h3m1 0h1m3 0h4m-40 1h2m1 0h1m10 0h1m3 0h1m1 0h4m1 0h1m1 0h1m1 0h2m2 0h1m1 0h2m1 0h2m-40 1h2m2 0h3m1 0h3m1 0h1m2 0h1m3 0h2m4 0h5m1 0h2m-34 1h6m1 0h3m1 0h2m2 0h1m2 0h1m2 0h1m4 0h3m2 0h3m1 0h1m1 0h1m1 0h2m-41 1h1m1 0h1m1 0h1m1 0h1m1 0h2m2 0h1m2 0h1m1 0h1m3 0h2m1 0h2m3 0h3m3 0h1m1 0h2m1 0h1m-41 1h1m3 0h1m2 0h1m2 0h1m1 0h4m2 0h4m1 0h2m1 0h1m1 0h1m2 0h2m1 0h4m1 0h2m-41 1h1m4 0h4m2 0h2m3 0h1m3 0h3m3 0h2m4 0h5m-37 1h1m1 0h2m1 0h1m1 0h3m3 0h1m1 0h1m5 0h4m1 0h2m2 0h1m1 0h6m2 0h1m-41 1h1m1 0h1m2 0h2m1 0h7m1 0h2m1 0h2m4 0h1m2 0h2m2 0h5m1 0h1m1 0h1m-33 1h2m2 0h1m1 0h6m1 0h4m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m3 0h1m-41 1h7m2 0h2m3 0h1m1 0h2m6 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m-40 1h1m5 0h1m1 0h4m2 0h1m1 0h4m1 0h1m1 0h2m1 0h2m2 0h3m3 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h2m6 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h5m1 0h1m-39 1h1m1 0h3m1 0h1m1 0h3m1 0h1m3 0h1m1 0h4m4 0h1m2 0h2m2 0h1m1 0h1m3 0h2m-41 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m3 0h2m2 0h1m1 0h4m3 0h4m1 0h1m-39 1h1m5 0h1m2 0h2m6 0h3m1 0h4m1 0h1m3 0h1m3 0h1m1 0h1m2 0h1m-40 1h7m1 0h1m1 0h1m2 0h1m1 0h4m1 0h1m4 0h1m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1"/></svg>';
+const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+const zap=(n,t)=>`https://wa.me/${n}?text=${encodeURIComponent(t)}`,local=encodeURIComponent(LOJA.endereco),fora='target="_blank" rel="noopener"';
+function agora(){const p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return{iso:`${p.year}-${p.month}-${p.day}`,h:+p.hour+p.minute/60}}
+function dia(n){const[a,m,d]=agora().iso.split('-').map(Number),t=new Date(Date.UTC(a,m-1,d+n)),iso=t.toISOString().slice(0,10),s=t.getUTCDay();return{s,h:iso in DATAS?DATAS[iso]:SEMANA[s]}}
+function situacao(){const{h}=agora(),j=dia(0).h;if(j&&h>=j[0]&&h<j[1])return[1,'Aberto agora'];if(j&&h<j[0])return[0,`Abre hoje às ${j[0]}h`];for(let i=1;i<14;i++){const d=dia(i);if(d.h)return[0,`Fechado agora. Abre ${i==1?'amanhã':DIAS[d.s].toLowerCase()} às ${d.h[0]}h`]}return[0,'']}
+const horarios=()=>`<table>${[2,3,4,5,6,0,1].map(d=>`<tr class="${d==dia(0).s?'hoje':''}"><th scope="row">${DIAS[d]}</th><td>${SEMANA[d]?`${SEMANA[d][0]}h às ${SEMANA[d][1]}h`:'Fechado'}</td></tr>`).join('')}</table>`;
+const aviso=()=>agora().iso<=AVISO.ate?`<p class="nota">${AVISO.texto}</p>`:'';
+const lista=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+
+const ABERTOS=[1,2,3,4,5,6,0].filter(d=>SEMANA[d]),comManha=d=>SEMANA[d][0]<12,soTarde=ABERTOS.filter(d=>!comManha(d));
+const LONGO=d=>DIAS[d].toLowerCase()+(d>0&&d<6?'-feira':'');
+const grupo=(t,tipo,ops)=>`<fieldset><legend>${t}</legend><div class="op ${tipo}">${ops.map(([v,n])=>`<button type="button" aria-pressed="false" data-${tipo}="${v}">${n}</button>`).join('')}</div></fieldset>`;
+function painel(){
+document.body.insertAdjacentHTML('beforeend',`
+<nav class="topo" role="tablist" aria-label="Seções">${[['inicio','Início'],['barbeiros',BARBEIROS.length>1?'Barbeiros':'Barbeiro'],['barbearia','Barbearia'],['produtos','Produtos']].map(([i,n])=>`<button role="tab" id="tab-${i}" aria-controls="${i}" data-ir="${i}">${n}</button>`).join('')}</nav>
+<main>
+<section class="aba inicio" id="inicio" role="tabpanel" aria-labelledby="tab-inicio"><img src="${MIDIA[BARBEIROS[0].foto]}" alt=""><div class="c"><h1 class="ouro">Invictus</h1><p class="sub">Barbearia</p><div class="l"></div><p>Cabelo, barba e sobrancelha<br>com hora marcada, em Passo Fundo.</p><p class="situacao"></p><div class="k"><button class="b" data-ir="barbeiros">Agendar horário</button><button class="b g" data-ir="barbearia">Conhecer a barbearia</button></div></div></section>
+<section class="aba" id="barbeiros" role="tabpanel" aria-labelledby="tab-barbeiros">${BARBEIROS.map((b,i)=>`<article class="barbeiro"><div class="foto"><img src="${MIDIA[b.foto]}" alt="${b.nome}, barbeiro"></div><div class="ficha"><h2>${b.nome}</h2><p><a class="ig" href="https://www.instagram.com/${b.instagram}/" ${fora}>@${b.instagram}</a></p>${grupo('O que você deseja fazer?','servico',SERVICOS.map(s=>[s,s]))}${grupo('Qual dia você prefere?','dia',[...ABERTOS.map(d=>[d,DIAS[d]]),['q','Tanto faz']])}${grupo('Qual turno?','turno',[['manhã','Manhã'],['tarde','Tarde']])}<p class="dica" aria-live="polite"></p><p class="erro" role="alert"></p><a class="b" data-agendar="${i}" href="${zap(b.whatsapp,`Olá, ${b.nome}. Gostaria de agendar um horário.`)}" ${fora}>Agendar pelo WhatsApp</a></div></article>`).join('')}</section>
+<section class="aba casa" id="barbearia" role="tabpanel" aria-labelledby="tab-barbearia"><div class="dentro"><h2>Invictus Barbearia</h2><p class="msg">${LOJA.mensagem}</p><div class="grade"><div class="painel"><h3>Onde estamos</h3><address>R. Irineo Peres da Silva, 60<br>São José, Passo Fundo, RS<br>99052-255</address><a class="b" href="https://www.google.com/maps/dir/?api=1&destination=${local}" ${fora}>Como chegar</a><a class="b g" href="https://www.instagram.com/${LOJA.instagram}/" ${fora}>@${LOJA.instagram}</a></div><div class="painel"><h3>Horários</h3><p class="situacao"></p>${horarios()}${aviso()}</div><div class="mapa"><iframe title="Mapa da Invictus Barbearia" loading="lazy" src="https://maps.google.com/maps?q=${local}&z=16&output=embed"></iframe></div></div></div></section>
+<section class="aba loja" id="produtos" role="tabpanel" aria-labelledby="tab-produtos"><div class="dentro"><h2>Produtos</h2><p>Linha Fox For Men. Escolha o seu e peça pelo WhatsApp.</p><ul>${PRODUTOS.map(([i,n,t])=>`<li><img src="${MIDIA[i]}" alt="${n}, Fox For Men"><h3>${n}</h3><p>${t}</p><a class="b" href="${zap(WHATSAPP_PRODUTOS,`Olá. Gostaria de pedir o produto ${n}, da Fox For Men (${t}). Está disponível?`)}" ${fora}>Pedir este produto</a></li>`).join('')}</ul></div></section>
+</main>`);
+const ficha=(f,x,e)=>{const on=t=>[...f.querySelectorAll(`[data-${t}][aria-pressed=true]`)],val=t=>on(t)[0]?.dataset[t],marca=(b,v)=>b.setAttribute('aria-pressed',v);
+const tipo=['servico','dia','turno'].find(t=>t in x.dataset);
+if(tipo){const v=x.getAttribute('aria-pressed')!='true';if(tipo!='servico')on(tipo).forEach(b=>marca(b,false));marca(x,v)}
+const manha=f.querySelector('[data-turno="manhã"]'),d=val('dia'),so=d>=0&&!comManha(d);
+if(so&&val('turno')=='manhã'){marca(manha,false);marca(f.querySelector('[data-turno=tarde]'),true)}
+manha.disabled=so;
+const s=on('servico').map(b=>b.dataset.servico.toLowerCase()),t=val('turno'),l=f.querySelector('[data-agendar]'),b=BARBEIROS[l.dataset.agendar];
+f.querySelector('.dica').textContent=so?`${DIAS[d]} tem atendimento só à tarde, das ${SEMANA[d][0]}h às ${SEMANA[d][1]}h.`:t=='manhã'&&soTarde.length&&!(d>=0)?`De manhã, o atendimento é só ${ABERTOS.filter(comManha).map(n=>n==6||n==0?`aos ${DIAS[n].toLowerCase()}s`:`às ${DIAS[n].toLowerCase()}s`).join(' e ')}.`:'';
+const falta=!s.length?'Escolha pelo menos um serviço.':d==null?'Escolha o dia de sua preferência.':!t?'Escolha o turno: manhã ou tarde.':'';
+if(tipo)f.querySelector('.erro').textContent='';
+l.href=zap(b.whatsapp,falta?`Olá, ${b.nome}. Gostaria de agendar um horário.`:`Olá, ${b.nome}. Gostaria de agendar ${lista(s)}. ${d=='q'?`Posso em qualquer dia, no turno da ${t}`:`Tenho preferência por ${LONGO(d)}, no turno da ${t}`}. Quais horários você tem disponíveis?`);
+if('agendar' in x.dataset&&falta){e.preventDefault();f.querySelector('.erro').textContent=falta}};
+const ir=id=>{if(!document.querySelector('.aba#'+id))id='inicio';document.querySelectorAll('.aba').forEach(a=>a.hidden=a.id!=id);document.querySelectorAll('[role=tab]').forEach(t=>t.setAttribute('aria-selected',t.dataset.ir==id));scrollTo(0,0)};
+const st=()=>{const[a,t]=situacao();document.querySelectorAll('.situacao').forEach(e=>{e.textContent=t;e.classList.toggle('aberto',!!a)})};st();setInterval(st,60000);
+const rota=()=>ir((location.hash||'#inicio').slice(1).replace(/\W/g,''));addEventListener('hashchange',rota);rota();
+document.addEventListener('click',e=>{const x=e.target.closest('button,a');if(!x)return;
+if(x.dataset.ir){if(location.hash=='#'+x.dataset.ir)scrollTo(0,0);else location.hash=x.dataset.ir}
+const f=x.closest('.ficha');
+if(f)ficha(f,x,e)});
+}
+function tv(){document.documentElement.classList.add('tv');const qr=`<div class="qr">${QR}<p>Aponte a câmera<br>e agende pelo WhatsApp</p></div>`;let n=-1;
+const T=()=>[...BARBEIROS.map(b=>`<img class="foto" src="${MIDIA[b.foto]}" alt=""><div class="d"><h1 class="ouro" style="font-size:8.2vw">Invictus</h1><div class="l"></div><p>${b.nome}<br>@${b.instagram}</p>${qr}</div>`),`<div style="width:100%"><h2>Produtos Fox For Men</h2><div class="pr">${PRODUTOS.map(([i,n])=>`<div><img src="${MIDIA[i]}" alt="">${n}</div>`).join('')}</div></div>`,`<div><h2>Horários</h2>${horarios()}</div><div><p>${situacao()[1]}</p>${aviso()}${qr}</div>`];
+const go=()=>{const t=T(),a=document.querySelector('.tela.on');n=(n+1)%t.length;const d=document.createElement('section');d.className='tela';d.innerHTML=t[n];document.body.append(d);d.getBoundingClientRect();d.classList.add('on');if(a)setTimeout(()=>a.remove(),1300)};go();setInterval(go,10000);
+const w=()=>navigator.wakeLock&&navigator.wakeLock.request('screen').catch(()=>{});w();document.addEventListener('visibilitychange',()=>document.visibilityState=='visible'&&w());document.addEventListener('click',()=>document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{}))}
+/[?&]vitrine/.test(location.search)?tv():painel();
+</script></body></html>
